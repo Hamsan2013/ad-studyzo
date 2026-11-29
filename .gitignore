@@ -1,0 +1,11 @@
+# Real secret keys (NEVER commit these)
+.env
+.env.local
+.env.production
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+android/app/build/
+.DS_Store
