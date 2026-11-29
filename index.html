@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AD StudyZo</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+</head>
+<body>
+  <!-- 3D SPLASH SCREEN -->
+  <section id="splash-screen" class="screen active">
+    <canvas id="splash-canvas"></canvas>
+    <div class="splash-overlay">
+      <p class="brand-tag">AD DEVELOPERS PRESENTS</p>
+      <h1 class="app-title">AD <span>StudyZo</span></h1>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- HYBRID LOGIN SCREEN -->
+  <section id="login-screen" class="screen">
+    <div class="glass-card login-card">
+      <div class="logo-badge">AZ</div>
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Sign in with your School ID</p>
+
+      <form id="login-form">
+        <label for="login-id">School ID</label>
+        <input id="login-id" type="text" placeholder="e.g. HAMSAN-ADMIN or NALLUR-9A-01" required autocomplete="username" />
+
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" placeholder="Enter your password" required autocomplete="current-password" />
+
+        <p id="login-error" class="error-msg"></p>
+        <button type="submit" id="login-btn" class="btn-primary">Enter StudyZo</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MAIN DASHBOARD SHELL -->
+  <section id="dashboard-screen" class="screen">
+    <header class="top-bar glass-card">
+      <div>
+        <h3 id="user-name">Student</h3>
+        <span id="user-role-badge" class="role-pill">STUDENT</span>
+      </div>
+      <div class="en-wallet">
+        <span id="en-amount">0 EN</span>
+        <small id="inr-amount">₹0.00</small>
+      </div>
+    </header>
+
+    <main class="dash-grid">
+      <div class="glass-card tile" data-tab="homework">
+        <h4>Daily Homework</h4>
+        <p>Complete tasks to unlock games & earn EN</p>
+      </div>
+      <div class="glass-card tile" data-tab="chat">
+        <h4>Class Chat</h4>
+        <p>Safe group chat, voice notes & study docs</p>
+      </div>
+      <div class="glass-card tile" data-tab="ai">
+        <h4>AI Study Tutor</h4>
+        <p>Free AI doubts solver & timetable scanner</p>
+      </div>
+      <div class="glass-card tile" data-tab="store">
+        <h4>Dopamine & Game Store</h4>
+        <p>3D animations, themes & mini-games</p>
+      </div>
+    </main>
+
+    <button id="logout-btn" class="btn-ghost">Sign Out</button>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
