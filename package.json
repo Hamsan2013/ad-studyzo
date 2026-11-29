@@ -1,0 +1,13 @@
+{
+  "name": "ad-studyzo",
+  "version": "1.0.0",
+  "description": "AD StudyZo - Gamified EdTech App by AD Developers",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3"
+  }
+}
