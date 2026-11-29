@@ -1,0 +1,8 @@
+{
+  "appId": "com.addeveloper's.studyzo",
+  "appName": "AD StudyZo",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
